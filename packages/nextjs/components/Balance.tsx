@@ -13,6 +13,7 @@ export const Balance = () => {
     args: [address],
     query: {
       enabled: isConnected && !!address,
+      refetchInterval: 5000,
     },
   });
 
@@ -25,8 +26,8 @@ export const Balance = () => {
   }
 
   return (
-    <div className="bg-indigo-200 rounded-2xl px-6 py-2">
-      <div className="text-base text-black">
+    <div className="bg-primary rounded-2xl px-6 py-2">
+      <div className="text-sm text-black font-momo font-semibold">
         {isLoading ? "Loading..." : `Balance: ${balance ? formatEther(balance) : "0"} FIR`}
       </div>
     </div>

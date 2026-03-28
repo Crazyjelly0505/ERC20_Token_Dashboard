@@ -8,7 +8,7 @@ import "~~/styles/globals.css";
 import { getMetadata } from "~~/utils/scaffold-eth/getMetadata";
 
 export const metadata = getMetadata({
-  title: "ERC20_Eoken",
+  title: "ERC20_Token",
   description: "Built an ERC20_Token dapp",
 });
 
