@@ -2,7 +2,7 @@
 
 import { NextPage } from "next";
 import { Balance } from "~~/components/Balance";
-import { Transfer } from "~~/components/WriteContract";
+import { Write } from "~~/components/WriteContract";
 
 const Home: NextPage = () => {
   return (
@@ -13,7 +13,7 @@ const Home: NextPage = () => {
         <h1 className="text-7xl font-black text-center drop-shadow-2xl racking-tighter">ERC20 Token DApp</h1>
         <Balance />
 
-        <Transfer />
+        <Write />
       </div>
     </main>
   );
